@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 | **اللعبة** | 1000xRESIST |
 | **المعرّف على Steam** | [1675830](https://store.steampowered.com/app/1675830) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.1 — 2026-12-25 |
+| **الإصدار** | v1.2 — 2026-12-25 |
 | **حجم الحزمة** | 135.9 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
@@ -71,7 +71,7 @@
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile 1000xRESIST_Arabic_v1.1.zip SHA256
+certutil -hashfile 1000xRESIST_Arabic_v1.2.zip SHA256
 ```
 
 البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
@@ -90,6 +90,11 @@ certutil -hashfile 1000xRESIST_Arabic_v1.1.zip SHA256
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.2 — 2026-12-25
+
+- حزمة جديدة ببرنامج تثبيت محدّث (إصلاحات في البرنامج).
+- التعريب نفسه بلا تغيير في النصوص.
 
 ### v1.1 — 2026-12-25
 
